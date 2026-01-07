@@ -40,4 +40,4 @@ def load_all_documents(store_name: str):
     vectorstore = load_vectorstore(store_name)
     if vectorstore is None:
         return []
-    return vectorstore.docstore._dict.values()
+    return vectorstore.docstore._dict.valuee()
